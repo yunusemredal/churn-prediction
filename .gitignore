@@ -1,0 +1,30 @@
+# Data never leaves the machine (PII + commercially sensitive)
+data/*
+!data/README.md
+*.csv
+*.parquet
+*.pkl
+
+# Models & caches
+*.h5
+*.keras
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+
+# v2: anonymised data also stays local (owner decision)
+v2/data/*
+!v2/data/README.md
+*.csv.gz
+
+# Internal process reports stay local
+docs/surec/
+.pytest_cache/
+
+# Local archive and local data folder (root only, so v2/data/README.md stays published)
+_archive/
+/data/
